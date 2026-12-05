@@ -103,7 +103,7 @@ div.ellipsis {
 
 <div>
 <span class="progress">
-<span style="background-color: #3178c6;width: 34.25712%;" class="progress-item"></span><span style="background-color: #A97BFF;width: 33.19422%;" class="progress-item"></span><span style="background-color: #b07219;width: 12.96936%;" class="progress-item"></span><span style="background-color: #f34b7d;width: 5.17152%;" class="progress-item"></span><span style="background-color: #701516;width: 4.01751%;" class="progress-item"></span><span style="background-color: #7355dd;width: 3.12296%;" class="progress-item"></span><span style="background-color: #336790;width: 2.33655%;" class="progress-item"></span><span style="background-color: #555555;width: 1.86239%;" class="progress-item"></span><span style="background-color: #3572A5;width: 1.17538%;" class="progress-item"></span><span style="background-color: #f1e05a;width: 0.94212%;" class="progress-item"></span><span style="background-color: #89e051;width: 0.61166%;" class="progress-item"></span><span style="background-color: #5686a5;width: 0.17869%;" class="progress-item"></span><span style="background-color: #F05138;width: 0.04187%;" class="progress-item"></span><span style="background-color: #663399;width: 0.04042%;" class="progress-item"></span><span style="background-color: #DA3434;width: 0.03747%;" class="progress-item"></span><span style="background-color: #e34c26;width: 0.03276%;" class="progress-item"></span><span style="background-color: #384d54;width: 0.00798%;" class="progress-item"></span>
+<span style="background-color: #3178c6;width: 34.22626%;" class="progress-item"></span><span style="background-color: #A97BFF;width: 33.18558%;" class="progress-item"></span><span style="background-color: #b07219;width: 12.95768%;" class="progress-item"></span><span style="background-color: #f34b7d;width: 5.16687%;" class="progress-item"></span><span style="background-color: #701516;width: 4.01389%;" class="progress-item"></span><span style="background-color: #7355dd;width: 3.12015%;" class="progress-item"></span><span style="background-color: #336790;width: 2.33444%;" class="progress-item"></span><span style="background-color: #555555;width: 1.86071%;" class="progress-item"></span><span style="background-color: #3572A5;width: 1.24314%;" class="progress-item"></span><span style="background-color: #f1e05a;width: 0.94127%;" class="progress-item"></span><span style="background-color: #89e051;width: 0.61110%;" class="progress-item"></span><span style="background-color: #5686a5;width: 0.17853%;" class="progress-item"></span><span style="background-color: #F05138;width: 0.04183%;" class="progress-item"></span><span style="background-color: #663399;width: 0.04038%;" class="progress-item"></span><span style="background-color: #DA3434;width: 0.03744%;" class="progress-item"></span><span style="background-color: #e34c26;width: 0.03273%;" class="progress-item"></span><span style="background-color: #384d54;width: 0.00798%;" class="progress-item"></span>
 </span>
 </div>
 
@@ -126,7 +126,7 @@ div.ellipsis {
                         TypeScript
                     </span>
                     <span class="percent">
-                        34.257%
+                        34.226%
                     </span>
             </li>
             <li style="animation-delay: 150ms;">
@@ -145,7 +145,7 @@ div.ellipsis {
                         Kotlin
                     </span>
                     <span class="percent">
-                        33.194%
+                        33.186%
                     </span>
             </li>
             <li style="animation-delay: 300ms;">
@@ -164,7 +164,7 @@ div.ellipsis {
                         Java
                     </span>
                     <span class="percent">
-                        12.969%
+                        12.958%
                     </span>
             </li>
             <li style="animation-delay: 450ms;">
@@ -183,7 +183,7 @@ div.ellipsis {
                         C++
                     </span>
                     <span class="percent">
-                        5.172%
+                        5.167%
                     </span>
             </li>
             <li style="animation-delay: 600ms;">
@@ -202,7 +202,7 @@ div.ellipsis {
                         Ruby
                     </span>
                     <span class="percent">
-                        4.018%
+                        4.014%
                     </span>
             </li>
             <li style="animation-delay: 750ms;">
@@ -221,7 +221,7 @@ div.ellipsis {
                         C#
                     </span>
                     <span class="percent">
-                        3.123%
+                        3.120%
                     </span>
             </li>
             <li style="animation-delay: 900ms;">
@@ -240,7 +240,7 @@ div.ellipsis {
                         PLpgSQL
                     </span>
                     <span class="percent">
-                        2.337%
+                        2.334%
                     </span>
             </li>
             <li style="animation-delay: 1050ms;">
@@ -259,7 +259,7 @@ div.ellipsis {
                         C
                     </span>
                     <span class="percent">
-                        1.862%
+                        1.861%
                     </span>
             </li>
             <li style="animation-delay: 1200ms;">
@@ -278,7 +278,7 @@ div.ellipsis {
                         Python
                     </span>
                     <span class="percent">
-                        1.175%
+                        1.243%
                     </span>
             </li>
             <li style="animation-delay: 1350ms;">
@@ -297,7 +297,7 @@ div.ellipsis {
                         JavaScript
                     </span>
                     <span class="percent">
-                        0.942%
+                        0.941%
                     </span>
             </li>
             <li style="animation-delay: 1500ms;">
@@ -316,7 +316,7 @@ div.ellipsis {
                         Shell
                     </span>
                     <span class="percent">
-                        0.612%
+                        0.611%
                     </span>
             </li>
             <li style="animation-delay: 1650ms;">
